@@ -165,6 +165,29 @@ nav ul li {
     border: 1px;
 }
 
+.tien-do{
+    background-color: white;
+    color: red;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0px 5px 15px;
+    text-align: center;
+}
+
+.bai-tap{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.mo-ta-bt{
+    background-color: white;
+    color: brown;
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px;
+}
+
 .khung-email{
     max-width: 500px;
     margin: 50px auto;
